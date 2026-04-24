@@ -1,0 +1,25 @@
+hscpipe/
+STRAY_LIGHT/
+data_reduction/
+*.tar.xz
+*.tar.gz
+*.memo
+*.md5
+request*
+.vscode
+
+# data and FITS
+*.fit
+*.fits
+_mapper
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# Jupyter
+.ipynb_checkpoints/

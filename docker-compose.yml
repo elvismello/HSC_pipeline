@@ -1,0 +1,16 @@
+# version: "3.8"
+
+services:
+  hscpipe:
+    # image: docker.io/lsstsqre/centos:7-stack-lsst_distrib-d_latest
+    image: hscpipe_custom_image
+    container_name: hscpipe_env
+    # stdin_open: true
+    tty: true
+    working_dir: /data_reduction/
+    volumes:
+      - ./data_reduction:/data_reduction
+      - ./misc/.bashrc:/root/.bashrc
+      - ./misc/hscpipe:/opt/hscpipe
+
+    build: .
